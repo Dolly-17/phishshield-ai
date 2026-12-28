@@ -293,7 +293,3 @@ npm run dev
 ## 🛡️ License
 
 Distributed under the **MIT License**. Free for educational and organizational use.
-
-
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black?logo=vercel&logoColor=white)](https://phishshield-ai-kappa.vercel.app/)
-[![API Status](https://img.shields.io/badge/API-Render-46E3B7?logo=render&logoColor=white)](https://phishshield-ai-ox9p.onrender.com/)
