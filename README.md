@@ -1,5 +1,7 @@
 # 🛡️ PhishShield AI — Autonomous Phishing & Threat Intelligence Platform
 
+[![Live Application](https://img.shields.io/badge/Live%20App-Vercel-black?logo=vercel&logoColor=white)](https://phishshield-ai-kappa.vercel.app)
+[![API Status](https://img.shields.io/badge/API%20Status-Render%20Live-46E3B7?logo=render&logoColor=white)](https://phishshield-ai-ox9p.onrender.com)
 [![Node.js](https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Next.js](https://img.shields.io/badge/Frontend-Next.js%2014%2F15-black?logo=next.js&logoColor=white)](https://nextjs.org/)
 [![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL%20(Supabase)-336791?logo=postgresql&logoColor=white)](https://supabase.com/)
